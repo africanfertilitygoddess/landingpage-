@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Landing Page</title>
+  <script src="/_sdk/data_sdk.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+    
+    html {
+      height: 100%;
+    }
+    
+    .smooth-scroll {
+      scroll-behavior: smooth;
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.6s ease-in;
+    }
+    
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .hover-lift {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .hover-lift:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+ </head>
+ <body class="smooth-scroll">
+  <main><!-- Hero Section -->
+   <section id="hero" class="min-h-full flex items-center justify-center px-6 py-20" style="background-color: #ddd589;">
+    <div class="max-w-4xl mx-auto text-center fade-in">
+     <h1 id="hero-headline" class="text-5xl md:text-6xl font-bold mb-6" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Transform Your Business Today</h1>
+     <p id="hero-subheadline" class="text-xl md:text-2xl mb-8" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Innovative solutions that drive growth and success for modern businesses</p><button id="hero-cta" class="px-8 py-4 text-lg font-semibold rounded-lg transition-all duration-300 hover:scale-105" style="background-color: #002fa7; color: #fffaeb;">Get Started</button>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="py-20 px-6" style="background-color: #fffaeb;">
+    <div class="max-w-5xl mx-auto fade-in">
+     <h2 id="about-title" class="text-4xl font-bold text-center mb-8" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">About Us</h2>
+     <p id="about-description" class="text-lg text-center max-w-3xl mx-auto leading-relaxed" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">We are a team of passionate professionals dedicated to helping businesses thrive in the digital age. With years of experience and a commitment to excellence, we deliver solutions that make a real difference.</p>
+    </div>
+   </section><!-- Photo Gallery Section -->
+   <section id="gallery" class="py-20 px-6" style="background-color: #fffaeb;">
+    <div class="max-w-6xl mx-auto">
+     <h2 id="gallery-title" class="text-4xl font-bold text-center mb-12" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Our Gallery</h2>
+     <div class="grid md:grid-cols-3 gap-6"><!-- Gallery Item 1 -->
+      <div class="rounded-lg overflow-hidden hover-lift" style="background-color: #ddd589; aspect-ratio: 4/3;">
+       <div class="w-full h-full flex items-center justify-center p-8">
+        <svg viewbox="0 0 200 200" class="w-full h-full"><rect width="200" height="200" fill="#d06352" /> <circle cx="100" cy="80" r="30" fill="#fffaeb" /> <path d="M 40 140 Q 100 100 160 140 L 160 200 L 40 200 Z" fill="#fffaeb" />
+        </svg>
+       </div>
+      </div><!-- Gallery Item 2 -->
+      <div class="rounded-lg overflow-hidden hover-lift" style="background-color: #ddd589; aspect-ratio: 4/3;">
+       <div class="w-full h-full flex items-center justify-center p-8">
+        <svg viewbox="0 0 200 200" class="w-full h-full"><rect width="200" height="200" fill="#002fa7" /> <polygon points="100,40 40,160 160,160" fill="#fffaeb" /> <circle cx="100" cy="120" r="20" fill="#d06352" />
+        </svg>
+       </div>
+      </div><!-- Gallery Item 3 -->
+      <div class="rounded-lg overflow-hidden hover-lift" style="background-color: #ddd589; aspect-ratio: 4/3;">
+       <div class="w-full h-full flex items-center justify-center p-8">
+        <svg viewbox="0 0 200 200" class="w-full h-full"><rect width="200" height="200" fill="#fffaeb" /> <rect x="50" y="50" width="100" height="100" fill="#d06352" /> <circle cx="100" cy="100" r="30" fill="#002fa7" />
+        </svg>
+       </div>
+      </div><!-- Gallery Item 4 -->
+      <div class="rounded-lg overflow-hidden hover-lift" style="background-color: #ddd589; aspect-ratio: 4/3;">
+       <div class="w-full h-full flex items-center justify-center p-8">
+        <svg viewbox="0 0 200 200" class="w-full h-full"><rect width="200" height="200" fill="#d06352" /> <circle cx="70" cy="70" r="40" fill="#fffaeb" /> <circle cx="130" cy="130" r="40" fill="#002fa7" />
+        </svg>
+       </div>
+      </div><!-- Gallery Item 5 -->
+      <div class="rounded-lg overflow-hidden hover-lift" style="background-color: #ddd589; aspect-ratio: 4/3;">
+       <div class="w-full h-full flex items-center justify-center p-8">
+        <svg viewbox="0 0 200 200" class="w-full h-full"><rect width="200" height="200" fill="#002fa7" /> <path d="M 100 40 L 160 160 L 40 160 Z" fill="#fffaeb" /> <rect x="80" y="120" width="40" height="40" fill="#d06352" />
+        </svg>
+       </div>
+      </div><!-- Gallery Item 6 -->
+      <div class="rounded-lg overflow-hidden hover-lift" style="background-color: #ddd589; aspect-ratio: 4/3;">
+       <div class="w-full h-full flex items-center justify-center p-8">
+        <svg viewbox="0 0 200 200" class="w-full h-full"><rect width="200" height="200" fill="#fffaeb" /> <circle cx="100" cy="100" r="60" fill="#d06352" /> <rect x="70" y="70" width="60" height="60" fill="#002fa7" />
+        </svg>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA Section -->
+   <section id="cta" class="py-20 px-6" style="background: linear-gradient(135deg, #d06352 0%, #ddd589 100%);">
+    <div class="max-w-4xl mx-auto text-center">
+     <h2 id="cta-headline" class="text-4xl font-bold mb-8" style="color: #fffaeb; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Ready to Transform Your Business?</h2><button id="cta-button" class="px-8 py-4 text-lg font-semibold rounded-lg transition-all duration-300 hover:scale-105" style="background-color: #002fa7; color: #fffaeb;">Contact Us Today</button>
+    </div>
+   </section><!-- Contact Form Section -->
+   <section id="contact" class="py-20 px-6" style="background-color: #fffaeb;">
+    <div class="max-w-2xl mx-auto">
+     <h2 id="contact-title" class="text-4xl font-bold text-center mb-12" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Get In Touch</h2>
+     <form id="contact-form" class="p-8 rounded-lg" style="background-color: #ffffff; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+      <div class="mb-6"><label for="name" class="block mb-2 font-semibold" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Name</label> <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border-2 focus:outline-none transition-colors" style="border-color: #ddd589; background-color: #ffffff; color: #002fa7;">
+      </div>
+      <div class="mb-6"><label for="email" class="block mb-2 font-semibold" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Email</label> <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border-2 focus:outline-none transition-colors" style="border-color: #ddd589; background-color: #ffffff; color: #002fa7;">
+      </div>
+      <div class="mb-6"><label for="message" class="block mb-2 font-semibold" style="color: #002fa7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Message</label> <textarea id="message" name="message" required rows="5" class="w-full px-4 py-3 rounded-lg border-2 focus:outline-none transition-colors" style="border-color: #ddd589; background-color: #ffffff; color: #002fa7;"></textarea>
+      </div><button type="submit" id="submit-button" class="w-full py-3 font-semibold rounded-lg transition-all duration-300 hover:opacity-90" style="background-color: #002fa7; color: #fffaeb;">Send Message</button>
+      <div id="form-message" class="mt-4 text-center hidden"></div>
+     </form>
+    </div>
+   </section>
+  </main>
+  <script>
+    const defaultConfig = {
+      background_color: "#ddd589",
+      surface_color: "#fffaeb",
+      text_color: "#002fa7",
+      primary_action_color: "#002fa7",
+      secondary_action_color: "#d06352",
+      font_family: "Inter",
+      font_size: 16,
+      hero_headline: "Transform Your Business Today",
+      hero_subheadline: "Innovative solutions that drive growth and success for modern businesses",
+      hero_cta_text: "Get Started",
+      about_title: "About Us",
+      about_description: "We are a team of passionate professionals dedicated to helping businesses thrive in the digital age. With years of experience and a commitment to excellence, we deliver solutions that make a real difference.",
+      gallery_title: "Our Gallery",
+      cta_headline: "Ready to Transform Your Business?",
+      cta_button_text: "Contact Us Today",
+      contact_title: "Get In Touch",
+      contact_button_text: "Send Message"
+    };
+
+    let currentRecordCount = 0;
+
+    const dataHandler = {
+      onDataChanged(data) {
+        currentRecordCount = data.length;
+      }
+    };
+
+    async function onConfigChange(config) {
+      const customFont = config.font_family || defaultConfig.font_family;
+      const baseFontStack = `-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`;
+      const baseSize = config.font_size || defaultConfig.font_size;
+      
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryActionColor = config.primary_action_color || defaultConfig.primary_action_color;
+      const secondaryActionColor = config.secondary_action_color || defaultConfig.secondary_action_color;
+
+      // Hero Section
+      const heroSection = document.getElementById('hero');
+      heroSection.style.backgroundColor = backgroundColor;
+      
+      const heroHeadline = document.getElementById('hero-headline');
+      heroHeadline.textContent = config.hero_headline || defaultConfig.hero_headline;
+      heroHeadline.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      heroHeadline.style.fontSize = `${baseSize * 2}px`;
+      heroHeadline.style.color = textColor;
+      
+      const heroSubheadline = document.getElementById('hero-subheadline');
+      heroSubheadline.textContent = config.hero_subheadline || defaultConfig.hero_subheadline;
+      heroSubheadline.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      heroSubheadline.style.fontSize = `${baseSize * 1.25}px`;
+      heroSubheadline.style.color = textColor;
+      
+      const heroCta = document.getElementById('hero-cta');
+      heroCta.textContent = config.hero_cta_text || defaultConfig.hero_cta_text;
+      heroCta.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      heroCta.style.fontSize = `${baseSize * 1.125}px`;
+      heroCta.style.backgroundColor = primaryActionColor;
+      heroCta.style.color = surfaceColor;
+
+      // About Section
+      document.getElementById('about').style.backgroundColor = surfaceColor;
+      
+      const aboutTitle = document.getElementById('about-title');
+      aboutTitle.textContent = config.about_title || defaultConfig.about_title;
+      aboutTitle.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      aboutTitle.style.fontSize = `${baseSize * 1.75}px`;
+      aboutTitle.style.color = textColor;
+      
+      const aboutDescription = document.getElementById('about-description');
+      aboutDescription.textContent = config.about_description || defaultConfig.about_description;
+      aboutDescription.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      aboutDescription.style.fontSize = `${baseSize * 1.125}px`;
+      aboutDescription.style.color = textColor;
+
+      // Gallery
+      document.getElementById('gallery').style.backgroundColor = surfaceColor;
+      
+      const galleryTitle = document.getElementById('gallery-title');
+      galleryTitle.textContent = config.gallery_title || defaultConfig.gallery_title;
+      galleryTitle.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      galleryTitle.style.fontSize = `${baseSize * 1.75}px`;
+      galleryTitle.style.color = textColor;
+      
+      const galleryCards = document.querySelectorAll('#gallery .hover-lift');
+      galleryCards.forEach(card => {
+        card.style.backgroundColor = backgroundColor;
+      });
+
+      // CTA Section
+      const ctaSection = document.getElementById('cta');
+      ctaSection.style.background = `linear-gradient(135deg, ${secondaryActionColor} 0%, ${backgroundColor} 100%)`;
+      
+      const ctaHeadline = document.getElementById('cta-headline');
+      ctaHeadline.textContent = config.cta_headline || defaultConfig.cta_headline;
+      ctaHeadline.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      ctaHeadline.style.fontSize = `${baseSize * 1.75}px`;
+      ctaHeadline.style.color = surfaceColor;
+      
+      const ctaButton = document.getElementById('cta-button');
+      ctaButton.textContent = config.cta_button_text || defaultConfig.cta_button_text;
+      ctaButton.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      ctaButton.style.fontSize = `${baseSize * 1.125}px`;
+      ctaButton.style.backgroundColor = primaryActionColor;
+      ctaButton.style.color = surfaceColor;
+
+      // Contact Section
+      document.getElementById('contact').style.backgroundColor = surfaceColor;
+      
+      const contactTitle = document.getElementById('contact-title');
+      contactTitle.textContent = config.contact_title || defaultConfig.contact_title;
+      contactTitle.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      contactTitle.style.fontSize = `${baseSize * 1.75}px`;
+      contactTitle.style.color = textColor;
+      
+      const submitButton = document.getElementById('submit-button');
+      submitButton.textContent = config.contact_button_text || defaultConfig.contact_button_text;
+      submitButton.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      submitButton.style.fontSize = `${baseSize}px`;
+      submitButton.style.backgroundColor = primaryActionColor;
+      submitButton.style.color = surfaceColor;
+      
+      // Form labels and inputs
+      const labels = document.querySelectorAll('#contact-form label');
+      labels.forEach(label => {
+        label.style.fontFamily = `${customFont}, ${baseFontStack}`;
+        label.style.fontSize = `${baseSize}px`;
+        label.style.color = textColor;
+      });
+      
+      const inputs = document.querySelectorAll('#contact-form input, #contact-form textarea');
+      inputs.forEach(input => {
+        input.style.fontFamily = `${customFont}, ${baseFontStack}`;
+        input.style.fontSize = `${baseSize}px`;
+        input.style.color = textColor;
+        input.style.borderColor = backgroundColor;
+      });
+    }
+
+    async function initApp() {
+      if (window.dataSdk) {
+        const initResult = await window.dataSdk.init(dataHandler);
+        if (!initResult.isOk) {
+          console.error("Failed to initialize data SDK");
+        }
+      }
+
+      if (window.elementSdk) {
+        await window.elementSdk.init({
+          defaultConfig,
+          onConfigChange,
+          mapToCapabilities: (config) => ({
+            recolorables: [
+              {
+                get: () => config.background_color || defaultConfig.background_color,
+                set: (value) => {
+                  config.background_color = value;
+                  window.elementSdk.setConfig({ background_color: value });
+                }
+              },
+              {
+                get: () => config.surface_color || defaultConfig.surface_color,
+                set: (value) => {
+                  config.surface_color = value;
+                  window.elementSdk.setConfig({ surface_color: value });
+                }
+              },
+              {
+                get: () => config.text_color || defaultConfig.text_color,
+                set: (value) => {
+                  config.text_color = value;
+                  window.elementSdk.setConfig({ text_color: value });
+                }
+              },
+              {
+                get: () => config.primary_action_color || defaultConfig.primary_action_color,
+                set: (value) => {
+                  config.primary_action_color = value;
+                  window.elementSdk.setConfig({ primary_action_color: value });
+                }
+              },
+              {
+                get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+                set: (value) => {
+                  config.secondary_action_color = value;
+                  window.elementSdk.setConfig({ secondary_action_color: value });
+                }
+              }
+            ],
+            borderables: [],
+            fontEditable: {
+              get: () => config.font_family || defaultConfig.font_family,
+              set: (value) => {
+                config.font_family = value;
+                window.elementSdk.setConfig({ font_family: value });
+              }
+            },
+            fontSizeable: {
+              get: () => config.font_size || defaultConfig.font_size,
+              set: (value) => {
+                config.font_size = value;
+                window.elementSdk.setConfig({ font_size: value });
+              }
+            }
+          }),
+          mapToEditPanelValues: (config) => new Map([
+            ["hero_headline", config.hero_headline || defaultConfig.hero_headline],
+            ["hero_subheadline", config.hero_subheadline || defaultConfig.hero_subheadline],
+            ["hero_cta_text", config.hero_cta_text || defaultConfig.hero_cta_text],
+            ["about_title", config.about_title || defaultConfig.about_title],
+            ["about_description", config.about_description || defaultConfig.about_description],
+            ["gallery_title", config.gallery_title || defaultConfig.gallery_title],
+            ["cta_headline", config.cta_headline || defaultConfig.cta_headline],
+            ["cta_button_text", config.cta_button_text || defaultConfig.cta_button_text],
+            ["contact_title", config.contact_title || defaultConfig.contact_title],
+            ["contact_button_text", config.contact_button_text || defaultConfig.contact_button_text]
+          ])
+        });
+      }
+
+      // Smooth scroll for CTA buttons
+      document.getElementById('hero-cta').addEventListener('click', () => {
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.getElementById('cta-button').addEventListener('click', () => {
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Contact form submission
+      const contactForm = document.getElementById('contact-form');
+      const formMessage = document.getElementById('form-message');
+      const submitButton = document.getElementById('submit-button');
+
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        if (currentRecordCount >= 999) {
+          formMessage.textContent = "Maximum limit of 999 submissions reached. Please contact us directly.";
+          formMessage.style.color = "#e53e3e";
+          formMessage.classList.remove('hidden');
+          return;
+        }
+
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+
+        submitButton.disabled = true;
+        submitButton.textContent = "Sending...";
+        submitButton.style.opacity = "0.6";
+
+        if (window.dataSdk) {
+          const result = await window.dataSdk.create({
+            name,
+            email,
+            message,
+            submittedAt: new Date().toISOString()
+          });
+
+          if (result.isOk) {
+            formMessage.textContent = "Thank you! Your message has been sent successfully.";
+            formMessage.style.color = "#38a169";
+            formMessage.classList.remove('hidden');
+            contactForm.reset();
+          } else {
+            formMessage.textContent = "Sorry, there was an error sending your message. Please try again.";
+            formMessage.style.color = "#e53e3e";
+            formMessage.classList.remove('hidden');
+          }
+        }
+
+        submitButton.disabled = false;
+        const config = window.elementSdk?.config || defaultConfig;
+        submitButton.textContent = config.contact_button_text || defaultConfig.contact_button_text;
+        submitButton.style.opacity = "1";
+      });
+    }
+
+    initApp();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99c96fdfd498c3ab',t:'MTc2MjgxODQ2Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
